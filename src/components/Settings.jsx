@@ -35,9 +35,9 @@ const Settings = () => {
               alt="profile"
               className="w-16 h-16 rounded-full object-cover"
             />
-            
+
             <div className="absolute  h-[24px] w-[24px] bottom-0 right-0 bg-violet-600 rounded-full p-1">
-              <img src={camera} />
+              <img src={camera} alt="camera-icon" />
             </div>
           </div>
 
@@ -48,8 +48,8 @@ const Settings = () => {
         </div>
 
         <p className="text-sm text-gray-700 mt-6 leading-relaxed border-b border-dashed pb-4">
-          Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing 
-          <br/> Elitr, Sed Diam Nonumy Eirmod Tempor Invidunt Ut <br/> 
+          Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing
+          <br /> Elitr, Sed Diam Nonumy Eirmod Tempor Invidunt Ut <br />
           Labore Et Dolore Magna Aliquam Erat, Sed Diam
         </p>
 

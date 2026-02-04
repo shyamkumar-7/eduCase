@@ -19,7 +19,8 @@ const Signup = () => {
 
   const handleSubmit = () => {
     const { fullName, phone, email, password, company, agency } = form;
-    if (!fullName || !phone || !email || !password ||  !agency) {
+    console.log(company)
+    if (!fullName || !phone || !email || !password || !agency) {
       alert("All fields are required");
       return;
     }
@@ -27,7 +28,7 @@ const Signup = () => {
     navigate("/settings");
   };
 
-  const isDisabled= !form.fullName || !form.phone || !form.email || !form.password || !form.agency
+  const isDisabled = !form.fullName || !form.phone || !form.email || !form.password || !form.agency
 
   return (
     <div className="min-h-screen flex justify-center items-center bg-gray-100">
@@ -92,7 +93,7 @@ const Signup = () => {
 
         <div className="mt-6 relative">
           <label className="absolute -top-2 left-3 px-1 text-sm font-semibold text-violet-700 bg-white">
-            Company name 
+            Company name
           </label>
           <input
             name="company"
@@ -141,7 +142,7 @@ const Signup = () => {
               ? "bg-gray-300 text-gray-500 cursor-not-allowed"
               : "bg-violet-600 text-white hover:bg-violet-700"
             } `}
-          // className="w-full mt-6 bg-violet-600 text-white font-semibold py-3 rounded-lg"
+        // className="w-full mt-6 bg-violet-600 text-white font-semibold py-3 rounded-lg"
         >
           Create Account
         </button>
